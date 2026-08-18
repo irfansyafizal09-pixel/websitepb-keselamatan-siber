@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kempen Kesedaran Keselamatan Siber</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="intro-page">
+
+    <main class="intro-container">
+        <div class="shield" aria-hidden="true">🛡️</div>
+
+        <p class="intro-kicker">KEMPEN ICT SEKOLAH</p>
+        <h1>KEMPEN KESEDARAN</h1>
+        <h2>KESELAMATAN SIBER</h2>
+
+        <p class="intro-subtitle">Lindungi diri anda dalam dunia digital</p>
+
+        <div class="loading" aria-label="Kemajuan pembukaan">
+            <div class="loading-bar" id="loadingBar"></div>
+        </div>
+
+        <p class="loading-text" id="loadingText">Sistem sedang bersedia...</p>
+
+        <a href="menu.html"
+           class="btn-mula disabled"
+           id="btnMula"
+           aria-disabled="true">
+            MULA
+        </a>
+    </main>
+
+    <audio id="introAudio" preload="auto">
+        <source src="audio/intro.mp3" type="audio/mpeg">
+        Pelayar anda tidak menyokong audio.
+    </audio>
+
+    <div id="audioPermission" class="audio-permission" aria-live="polite">
+        <div class="permission-box">
+            <div class="permission-icon">🔊</div>
+            <h3>Audio Pembukaan</h3>
+            <p>Pelayar memerlukan satu klik untuk memainkan audio.</p>
+            <button id="audioButton" type="button">AKTIFKAN AUDIO</button>
+        </div>
+    </div>
+
+    <script>
+        const audio = document.getElementById("introAudio");
+        const loadingBar = document.getElementById("loadingBar");
+        const loadingText = document.getElementById("loadingText");
+        const btnMula = document.getElementById("btnMula");
+        const audioPermission = document.getElementById("audioPermission");
+        const audioButton = document.getElementById("audioButton");
+
+        let audioStarted = false;
+        let completed = false;
+
+        function setProgress(percent) {
+            const safePercent = Math.max(0, Math.min(100, percent));
+            loadingBar.style.width = safePercent + "%";
+        }
+
+        function unlockStartButton() {
+            if (completed) return;
+            completed = true;
+
+            setProgress(100);
+            loadingText.textContent = "Sistem keselamatan sedia • 100%";
+            btnMula.classList.remove("disabled");
+            btnMula.classList.add("active");
+            btnMula.setAttribute("aria-disabled", "false");
+        }
+
+        async function startAudio() {
+            if (audioStarted) return;
+
+            try {
+                await audio.play();
+                audioStarted = true;
+                audioPermission.classList.remove("show");
+                loadingText.textContent = "Memuatkan sistem keselamatan... 0%";
+            } catch (error) {
+                audioPermission.classList.add("show");
+                loadingText.textContent = "Aktifkan audio untuk meneruskan...";
+            }
+        }
+
+        window.addEventListener("load", () => {
+            setProgress(0);
+            loadingText.textContent = "Sistem sedang bersedia...";
+
+            setTimeout(() => {
+                loadingText.textContent = "Memulakan audio keselamatan...";
+                startAudio();
+            }, 5000);
+        });
+
+        audioButton.addEventListener("click", async () => {
+            try {
+                await audio.play();
+                audioStarted = true;
+                audioPermission.classList.remove("show");
+                loadingText.textContent = "Memuatkan sistem keselamatan... 0%";
+            } catch (error) {
+                loadingText.textContent = "Audio tidak dapat dimainkan. Semak fail audio/intro.mp3";
+            }
+        });
+
+        audio.addEventListener("timeupdate", () => {
+            if (!audio.duration || Number.isNaN(audio.duration)) return;
+
+            const progress = (audio.currentTime / audio.duration) * 100;
+            const percent = Math.floor(progress);
+
+            setProgress(progress);
+            loadingText.textContent = "Memuatkan sistem keselamatan... " + percent + "%";
+        });
+
+        audio.addEventListener("ended", unlockStartButton);
+
+        audio.addEventListener("error", () => {
+            loadingText.textContent = "Audio gagal dimuatkan. Semak audio/intro.mp3";
+        });
+
+        btnMula.addEventListener("click", (event) => {
+            if (btnMula.classList.contains("disabled")) {
+                event.preventDefault();
+            }
+        });
+    </script>
+
+</body>
+</html>

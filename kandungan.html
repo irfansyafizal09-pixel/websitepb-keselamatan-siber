@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keselamatan Siber | Kempen Kesedaran</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+        <a class="logo" href="menu.html" aria-label="Cybersecurity Home">
+            <span class="logo-icon">🛡️</span>
+            <span>CYBERSECURITY</span>
+        </a>
+
+        <ul class="nav-menu">
+            <li>
+                <a href="menu.html" class="nav-link">HOME</a>
+            </li>
+            <li>
+                <a href="kandungan.html" class="nav-link active" aria-current="page">
+                    KESELAMATAN SIBER
+                </a>
+            </li>
+            <li>
+                <a href="penutup.html" class="nav-link">PENUTUP</a>
+            </li>
+        </ul>
+    </nav>
+
+    <header class="page-header">
+        <p class="section-label">KEMPEN KESEDARAN ICT</p>
+        <h1>KESELAMATAN SIBER</h1>
+        <p>Kenali ancaman. Lindungi maklumat. Kekal selamat.</p>
+    </header>
+
+    <div class="sub-navigation" id="subNavigation">
+        <a href="#ancaman" class="sub-link active" data-section="ancaman">⚠️ Ancaman</a>
+        <a href="#lindungi" class="sub-link" data-section="lindungi">🛡️ Perlindungan</a>
+        <a href="#video" class="sub-link" data-section="video">▶️ Video</a>
+    </div>
+
+    <main>
+        <section id="ancaman" class="content-section tracked-section">
+            <p class="section-label">KENALI ANCAMAN</p>
+            <h2>ANCAMAN SIBER YANG BIASA BERLAKU</h2>
+            <p class="section-intro">
+                Ancaman siber boleh berlaku melalui mesej, laman web, aplikasi atau fail.
+                Kenali tanda-tandanya supaya anda tidak mudah terperangkap.
+            </p>
+
+            <div class="info-grid">
+                <article class="info-card">
+                    <a href="#zoom-phishing" class="info-image-link" aria-label="Klik untuk lihat gambar Phishing dengan lebih jelas">
+                        <img src="images/phishing.png" alt="Contoh ancaman phishing">
+                        <span class="zoom-hint">🔍 Klik untuk besarkan</span>
+                    </a>
+                    <div class="info-card-body">
+                        <span class="risk-tag">ANCAMAN 01</span>
+                        <h3>Phishing</h3>
+                        <p>
+                            Phishing ialah cubaan memperdaya pengguna supaya memberikan
+                            maklumat sulit melalui mesej, e-mel atau laman web palsu.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="info-card">
+                    <a href="#zoom-malware" class="info-image-link" aria-label="Klik untuk lihat gambar Malware dengan lebih jelas">
+                        <img src="images/malware.png" alt="Ilustrasi ancaman malware">
+                        <span class="zoom-hint">🔍 Klik untuk besarkan</span>
+                    </a>
+                    <div class="info-card-body">
+                        <span class="risk-tag">ANCAMAN 02</span>
+                        <h3>Malware</h3>
+                        <p>
+                            Malware ialah perisian berbahaya yang boleh merosakkan sistem,
+                            mencuri maklumat atau mengganggu operasi komputer.
+                        </p>
+                    </div>
+                </article>
+
+                <article class="info-card">
+                    <a href="#zoom-password" class="info-image-link" aria-label="Klik untuk lihat gambar Kata Laluan Lemah dengan lebih jelas">
+                        <img src="images/password.png" alt="Keselamatan kata laluan">
+                        <span class="zoom-hint">🔍 Klik untuk besarkan</span>
+                    </a>
+                    <div class="info-card-body">
+                        <span class="risk-tag">ANCAMAN 03</span>
+                        <h3>Kata Laluan Lemah</h3>
+                        <p>
+                            Kata laluan yang mudah diteka boleh menyebabkan akaun menjadi
+                            lebih mudah diceroboh oleh pihak yang tidak bertanggungjawab.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+            <!-- PAPARAN GAMBAR BESAR - TANPA JAVASCRIPT -->
+            <div id="zoom-phishing" class="image-lightbox" role="dialog" aria-label="Paparan besar gambar Phishing">
+                <a href="#ancaman" class="lightbox-backdrop" aria-label="Tutup paparan gambar"></a>
+                <div class="lightbox-content">
+                    <a href="#ancaman" class="lightbox-close" aria-label="Tutup">&times;</a>
+                    <img src="images/phishing.png" alt="Paparan besar contoh ancaman phishing">
+                    <div class="lightbox-caption">
+                        <span>ANCAMAN 01</span>
+                        <h3>Phishing</h3>
+                        <p>Contoh mesej atau laman web palsu yang cuba memperdaya pengguna untuk memberikan maklumat sulit.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="zoom-malware" class="image-lightbox" role="dialog" aria-label="Paparan besar gambar Malware">
+                <a href="#ancaman" class="lightbox-backdrop" aria-label="Tutup paparan gambar"></a>
+                <div class="lightbox-content">
+                    <a href="#ancaman" class="lightbox-close" aria-label="Tutup">&times;</a>
+                    <img src="images/malware.png" alt="Paparan besar ilustrasi ancaman malware">
+                    <div class="lightbox-caption">
+                        <span>ANCAMAN 02</span>
+                        <h3>Malware</h3>
+                        <p>Ilustrasi perisian berbahaya yang boleh merosakkan sistem, mencuri maklumat atau mengganggu operasi komputer.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="zoom-password" class="image-lightbox" role="dialog" aria-label="Paparan besar gambar Kata Laluan Lemah">
+                <a href="#ancaman" class="lightbox-backdrop" aria-label="Tutup paparan gambar"></a>
+                <div class="lightbox-content">
+                    <a href="#ancaman" class="lightbox-close" aria-label="Tutup">&times;</a>
+                    <img src="images/password.png" alt="Paparan besar keselamatan kata laluan">
+                    <div class="lightbox-caption">
+                        <span>ANCAMAN 03</span>
+                        <h3>Kata Laluan Lemah</h3>
+                        <p>Contoh risiko penggunaan kata laluan yang mudah diteka dan kepentingan memilih kata laluan yang lebih kuat.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="lindungi" class="protect-section tracked-section">
+            <p class="section-label">LINDUNGI DIRI</p>
+            <h2>6 LANGKAH KESELAMATAN DIGITAL</h2>
+            <p class="section-intro">
+                Amalkan langkah mudah ini setiap kali menggunakan Internet dan akaun dalam talian.
+            </p>
+
+            <div class="tips-grid">
+                <article class="tip">
+                    <span>01</span>
+                    <div>
+                        <h3>Gunakan Kata Laluan Kuat</h3>
+                        <p>Gunakan gabungan huruf, nombor dan simbol serta elakkan kata laluan yang mudah diteka.</p>
+                    </div>
+                </article>
+
+                <article class="tip">
+                    <span>02</span>
+                    <div>
+                        <h3>Aktifkan Pengesahan Dua Faktor</h3>
+                        <p>Tambahkan lapisan keselamatan tambahan kepada akaun penting anda.</p>
+                    </div>
+                </article>
+
+                <article class="tip">
+                    <span>03</span>
+                    <div>
+                        <h3>Jangan Kongsi OTP</h3>
+                        <p>Kod OTP ialah maklumat sulit dan tidak sepatutnya diberikan kepada orang lain.</p>
+                    </div>
+                </article>
+
+                <article class="tip">
+                    <span>04</span>
+                    <div>
+                        <h3>Periksa Pautan</h3>
+                        <p>Pastikan alamat laman web adalah betul sebelum memasukkan maklumat peribadi.</p>
+                    </div>
+                </article>
+
+                <article class="tip">
+                    <span>05</span>
+                    <div>
+                        <h3>Kemas Kini Perisian</h3>
+                        <p>Pastikan sistem dan aplikasi sentiasa menerima kemas kini keselamatan.</p>
+                    </div>
+                </article>
+
+                <article class="tip">
+                    <span>06</span>
+                    <div>
+                        <h3>Fikir Sebelum Klik</h3>
+                        <p>Jangan membuka pautan atau fail daripada sumber yang mencurigakan.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section id="video" class="video-section tracked-section">
+            <p class="section-label">MULTIMEDIA</p>
+            <h2>VIDEO KESEDARAN KESELAMATAN SIBER</h2>
+            <p class="section-intro">
+                Tonton video berikut untuk mengetahui lebih lanjut mengenai amalan keselamatan ketika menggunakan Internet.
+            </p>
+
+            <div class="video-frame">
+                <video controls preload="metadata">
+                    <source src="video/cyber.mp4" type="video/mp4">
+                    Pelayar anda tidak menyokong video.
+                </video>
+            </div>
+
+            <div class="next-area" style="padding: 28px 0 0;">
+                <a href="tiktok-info.html" class="second-btn">📱 INFO & 3 VIDEO TIKTOK →</a>
+            </div>
+        </section>
+
+        <div class="next-area">
+            <a href="menu.html" class="second-btn">← HOME</a>
+            <a href="penutup.html" class="main-btn">SETERUSNYA →</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>Kempen Kesedaran Keselamatan Siber</p>
+        <p class="footer-small">Bijak • Berwaspada • Selamat</p>
+    </footer>
+
+    <script>
+        const subLinks = document.querySelectorAll(".sub-link");
+        const trackedSections = document.querySelectorAll(".tracked-section");
+
+        function setActiveSubLink(sectionId) {
+            subLinks.forEach((link) => {
+                link.classList.toggle("active", link.dataset.section === sectionId);
+            });
+        }
+
+        const observer = new IntersectionObserver((entries) => {
+            const visible = entries
+                .filter((entry) => entry.isIntersecting)
+                .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+
+            if (visible.length > 0) {
+                setActiveSubLink(visible[0].target.id);
+            }
+        }, {
+            rootMargin: "-25% 0px -55% 0px",
+            threshold: [0.05, 0.2, 0.5]
+        });
+
+        trackedSections.forEach((section) => observer.observe(section));
+
+        subLinks.forEach((link) => {
+            link.addEventListener("click", () => {
+                setActiveSubLink(link.dataset.section);
+            });
+        });
+    </script>
+
+</body>
+</html>
